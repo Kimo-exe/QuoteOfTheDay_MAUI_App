@@ -1,0 +1,32 @@
+﻿<ContentPage
+    x:Class="QuoteOfTheDay.Views.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Quote of the Day">
+
+    <VerticalStackLayout
+        Padding="24"
+        Spacing="16"
+        VerticalOptions="Center">
+
+        <Label
+            FontSize="24"
+            HorizontalTextAlignment="Center"
+            LineBreakMode="WordWrap"
+            Text="{Binding Text}" />
+
+        <Label
+            FontSize="16"
+            HorizontalTextAlignment="Center"
+            Text="{Binding Author, StringFormat='— {0}'}"
+            TextColor="Gray" />
+
+        <Button
+            Command="{Binding LoadQuoteCommand}"
+            HorizontalOptions="Center"
+            Text="New Quote" />
+
+        <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" />
+
+    </VerticalStackLayout>
+</ContentPage>

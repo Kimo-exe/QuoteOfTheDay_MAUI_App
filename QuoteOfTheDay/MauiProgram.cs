@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using QuoteOfTheDay.Models;
 
 namespace QuoteOfTheDay
 {
@@ -18,6 +19,12 @@ namespace QuoteOfTheDay
 #if DEBUG
     		builder.Logging.AddDebug();
 #endif
+
+            builder.Services.AddSingleton<IQuoteService, QuoteService>();
+
+            builder.Services.AddSingleton<MainPageViewModel>();
+            builder.Services.AddSingleton<QuoteOfTheDay.Views.MainPage>();
+
 
             return builder.Build();
         }
