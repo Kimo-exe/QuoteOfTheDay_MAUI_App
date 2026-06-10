@@ -17,7 +17,7 @@ namespace QuoteOfTheDay.Services
                 "https://api.quotable.io/random");
 
                 if (response == null)
-                    return new Quote { Text = "You matter to me", Author = "Akram Sobh" };
+                    return new Quote { Text = "error while loading quote", Author = "Press refresh" };
 
                 return new Quote
                 {
