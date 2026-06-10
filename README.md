@@ -21,3 +21,4 @@ The reason I made this cause I have a friend struggling with mental health and s
 
 ## To Do
 - Android widget support
+- Fix API key
